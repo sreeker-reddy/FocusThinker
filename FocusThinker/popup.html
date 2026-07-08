@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Screen Attention Monitor</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <h1>Screen Attention</h1>
+
+    <div id="status">
+        <span id="state">Loading…</span>
+    </div>
+
+    <div id="details">
+        <div><strong>Reason:</strong> <span id="reason">—</span></div>
+        <div><strong>Yaw:</strong> <span id="yaw">0°</span></div>
+        <div><strong>Pitch:</strong> <span id="pitch">0°</span></div>
+        <div><strong>Updated:</strong> <span id="time">—</span></div>
+    </div>
+
+    <button id="refresh">Refresh</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
